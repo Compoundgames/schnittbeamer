@@ -1,0 +1,17 @@
+{
+ "name": "Schnittbeamer",
+ "short_name": "Schnittbeamer",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#175057",
+ "theme_color": "#f8c81c",
+ "icons": [
+  {
+   "src": "symbol.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
